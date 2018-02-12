@@ -1,6 +1,6 @@
 Gases have their own registry. As such, you can register new gases using the appropriate registry event, like so:
 ```java
-public void addGases(RegistryEvent.Register<Gas> event) {
+public void addGases(RegistryEvent.Register<IGas> event) {
   event.register(new Gas(GasTypes.SMOKE, 0xFFF4C242).setRegistryName(YourMod.MOD_ID, "my_smoke"));
 }
 ```
