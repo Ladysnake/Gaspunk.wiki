@@ -11,7 +11,7 @@ As Ladysnake does not currently have its own maven, you have basically 3 options
 * Use [Jitpack](https://jitpack.io/). The dependency block for gaspunk would be
 ```gradle
 dependencies {
-		compile 'com.github.Ladysnake:Gaspunk:master-SNAPSHOT'
-	}
+	compile 'com.github.Ladysnake:Gaspunk:master-SNAPSHOT'
+}
 ```
 * Use the [Curseforge Maven Endpoint](https://authors.curseforge.com/docs/api). It's not very good for your sanity though, so only use that if you run out of options somehow.
