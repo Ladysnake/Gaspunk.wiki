@@ -18,9 +18,10 @@ repositories {
 }
 dependencies {
     deobfCompile "gaspunk:gaspunk:${project.mc_version}:${project.gp_version}"
-    deobfCompile "gaspunk:ladylib:${project.mc_version}:${project.gp_version}"
+    deobfCompile "gaspunk:ladylib:${project.mc_version}:${project.ll_version}"
 }
 ```
+Note that `mc_version`, `gp_version` and `ll_version` should be specified in your `gradle.properties` file.
 For a complete project using this, see [Gaspunk Inhaler](https://github.com/UpcraftLP/Gaspunk-Inhaler) by UpcraftLP.
 * Use [Jitpack](https://jitpack.io/). The dependency block for gaspunk would be
 ```gradle
