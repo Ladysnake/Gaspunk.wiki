@@ -8,10 +8,26 @@ This wiki contains mostly information for developers. Gameplay documentation sho
 As Ladysnake does not currently have its own maven, you have basically 3 options. Note that [very basic integration](https://github.com/Ladysnake/Gaspunk/wiki/Custom-gas-behaviour-for-your-entities) doesn't require gaspunk to be installed.
 
 * Manually put the downloaded jar file from curse into a `lib` folder in your workspace. This is the easiest option but not quite recommended as you shouldn't add the file to your own git repository.
+* Use the [Curseforge Maven Endpoint](https://authors.curseforge.com/docs/api). Example:
+```gradle
+repositories {
+    maven {
+        name = "CurseForge"
+        url = "https://minecraft.curseforge.com/api/maven/"
+    }
+}
+dependencies {
+    deobfCompile "gaspunk:gaspunk:${project.mc_version}:${project.gp_version}"
+    deobfCompile "gaspunk:ladylib:${project.mc_version}:${project.gp_version}"
+}
+```
+For a complete project using this, see [Gaspunk Inhaler](https://github.com/UpcraftLP/Gaspunk-Inhaler) by UpcraftLP.
 * Use [Jitpack](https://jitpack.io/). The dependency block for gaspunk would be
 ```gradle
+repositories {
+    maven { url 'https://jitpack.io' }
+}
 dependencies {
 	compile 'com.github.Ladysnake:Gaspunk:master-SNAPSHOT'
 }
 ```
-* Use the [Curseforge Maven Endpoint](https://authors.curseforge.com/docs/api). It's not very good for your sanity though, so only use that if you run out of options somehow.
