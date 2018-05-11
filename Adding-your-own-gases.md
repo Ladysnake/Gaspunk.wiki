@@ -96,6 +96,6 @@ public void addGases(RegistryEvent.Register<IGas> event) {
 }
 ```
 
-The code above will register a new colored smoke, which is the most basic gas you can make. It will automatically add the corresponding tube and grenade to gaspunk's creative tab as well. There are however several ways of adding custom behaviour for your gas. First, create a class that implements `IGas`. You can then override its methods to your liking.
+The code above will register a new colored smoke, which is the most basic gas you can make. It will automatically add the corresponding tube and grenade to gaspunk's creative tab as well. There are however several ways of adding custom behaviour for your gas. The first one is to create your own `IGasAgent` and pass it to the builder. The second one is to make your own implementation of `IGas`. 
 
-The most useful method to override should be `applyEffect`. This method is called every tick when an entity is breathing your gas. Most parameters should be fairly explicit, though you may be wondering what `concentration` is. Gas clouds actually compute the clear path distance in blocks between the emission point and the affected entities. That `concentration` is the computed distance divided by the maximum gas propagation distance.
+The most useful method to override would be `applyEffect`. This method is called every tick when an entity is breathing your gas. Most parameters should be fairly explicit, though you may be wondering what `concentration` is. Gas clouds actually compute the clear path distance in blocks between the emission point and the affected entities. That `concentration` is the computed distance divided by the maximum gas propagation distance.

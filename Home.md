@@ -1,6 +1,8 @@
 Welcome to the Gaspunk wiki!
 This wiki contains mostly information for developers. Gameplay documentation should be available soon-ish on the FTB wiki.
 
+All of the API module of gaspunk is documented, so go check that first if you have any question.
+
 ---
 
 ## Installing Gaspunk in your workspace
